@@ -18,4 +18,4 @@ Python · TypeScript · JavaScript · SQL (SQLite, MySQL, PostgreSQL) · FastAPI
 
 ### Earlier projects
 
-Small browser games written in p5.js and Matter.js while learning to program, such as [T-Rex Runner](https://github.com/Adityakhannaa/trex), [Plinko](https://github.com/Adityakhannaa/plinko-game) and [Slingshot Physics](https://github.com/Adityakhannaa/slingshot-physics-game). Most have a playable version on GitHub Pages.
+Small browser games written in p5.js and Matter.js while learning to program, such as [T-Rex Runner](https://github.com/Adityakhannaa/trex), [Kill the Monster](https://github.com/Adityakhannaa/kill-the-monster-game) and [Tower Siege](https://github.com/Adityakhannaa/tower-siege-game). Each one can be played on GitHub Pages.
